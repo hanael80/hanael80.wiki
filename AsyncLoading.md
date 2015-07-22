@@ -8,3 +8,4 @@
  * 위의 AsyncLoadingThreadEnabled가 true여야 한다.
  * WITH_EDITORONLY_DATA 가 0이어야 한다. WITH_EDITORONLY_DATA가 0이려면 에디터에서 선택된 뷰포트나 모바일 프리뷰로 실행하지 않고 실행 버튼으로 실행해야 된다.
 * StreamableManager는 뭘까?
+* [비동기 에셋 로딩 언리얼 문서](https://docs.unrealengine.com/latest/KOR/Programming/Assets/AsyncLoading/index.html)
