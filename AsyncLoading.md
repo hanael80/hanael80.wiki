@@ -1,6 +1,10 @@
-DefaultEngine.ini 에
-[Core.System]
-AsyncLoadingThreadEnabled=True
+* DefaultEngine.ini에 아래를 넣으면 된다.
+
+> [Core.System]<br/>
+> AsyncLoadingThreadEnabled=True
+
 를 넣으면 기본적으로 FAsyncLoadingThread::IsMultithreaded()가 true가 된다.
-![](https://lh4.googleusercontent.com/4tF3w34UB7NvbdFz_zAh09SSLc3c9iB14jHK0ZjQIGxZ1nxMzsMm8jljOrC8gnhqMxduQFhhvehloHo=w1896-h855-rw)
-StreamableManager는 뭘까?
+* FAsyncLoadingThread::IsMultithreaded()가 true 이여야 다른 쓰레드에서 로딩을 할 수 있는 것 같다. 이를 위해선 아래의 조건이 필요하다.
+ * 위의 AsyncLoadingThreadEnabled가 true여야 한다.
+ * WITH_EDITORONLY_DATA 가 0이어야 한다. WITH_EDITORONLY_DATA가 0이려면 에디터에서 선택된 뷰포트나 모바일 프리뷰로 실행하지 않고 실행 버튼으로 실행해야 된다.
+* StreamableManager는 뭘까?
