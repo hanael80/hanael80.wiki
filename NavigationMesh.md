@@ -34,3 +34,5 @@
 		* FPImplRecastNavMesh::Serialize
 		* dtNavMesh::init
 	* Detour는 길을 막아서 돌아가게 하는 그런거
+* "RecastNavMesh" 문자열에 대한 인덱스는 7308
+* Export.ClassIndex에 해당하는 클래스는 파일 내에서 Export.SerialOffset부터 Export.SerialSize 크기만큼 저장돼 있다.
