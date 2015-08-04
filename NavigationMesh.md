@@ -22,7 +22,7 @@
 		* -> dtNavMeshQuery::findPath 하면 dtQueryResult에 결과가 나옴
 	* dtPoly는 하나의 폴리곤을 얘기하는듯. dtMeshTile은 뭐지. dtLink도. dtNavMesh에 타일을 추가하네.
  	* dtMeshTile 안에 버텍스 정보들(verts)이 있고 dtPoly는 verts 내의 인덱스 정보를 가지고 있음. dtLink는 dtPoly를 연결
-	* RecastMesh와 DetourMesh의 차이는? Recast는 Detour의 네비게이션 메쉬를 생성하기 위한 메쉬 데이터… Detour를 통해 길을 찾는다.
+	* RecastMesh와 DetourMesh의 차이는? Recast는 Detour의 네비게이션 메쉬를 생성하기 위한 메쉬 데이터… Detour를 통해 길을 찾는다. [관련 자료](http://www.gamedev.net/blog/33/entry-2210775-more-recast-and-detour/)
 	* Load 1단계 : FLinkerLoad 객체 생성 
 		* FLinkerLoad::CreateLinker
 		* -> FLinkerLoad::Tick
