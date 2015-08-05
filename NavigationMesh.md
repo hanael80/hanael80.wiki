@@ -36,3 +36,4 @@
 	* Detour는 길을 막아서 돌아가게 하는 그런거
 * "RecastNavMesh" 문자열에 대한 인덱스는 7308
 * Export.ClassIndex에 해당하는 클래스는 파일 내에서 Export.SerialOffset부터 Export.SerialSize 크기만큼 저장돼 있다.
+* 길찾기 붙인 후 내 자리에서 돌려보니 1초에 7천번 정도 가능했다.
