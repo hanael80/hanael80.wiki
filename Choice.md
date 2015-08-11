@@ -1,5 +1,5 @@
 ### 표지 : 뉴파랑레자
-<img src="https://github.com/hanael80/hanael80/raw/master/temp/cover.jpg" width=50% />
+<img src="https://github.com/hanael80/hanael80/raw/master/temp/cover.jpg" width=40% />
 ***
 ### (4)-111.jpg
 <img src="https://github.com/hanael80/hanael80/raw/master/temp/(4)-111.jpg" width=50% />
