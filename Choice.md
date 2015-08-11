@@ -1,5 +1,6 @@
 # 1. 포켓사진
 <img src="https://github.com/hanael80/hanael80/raw/master/temp/(113).jpg" width=60% />
+포켓사진이 작다 보니 배경을 조금 잘라서 인물이 좀 더 잘 보이게 해 주시면 감사하겠습니다 ^^
 ***
 # 2. 16x20inch 사이즈 캔디액자
 <img src="https://github.com/hanael80/hanael80/raw/master/temp/(4)-111.jpg" width=60% />
