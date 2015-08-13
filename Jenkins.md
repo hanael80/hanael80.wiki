@@ -1,3 +1,10 @@
+Perforce
+P4PORT : 175.207.8.117:1666
+Username : hanael
+Workspace : hanael_jenkins
+Client View Type
+View Map : //depot/Trunk/Client/...
+
 Perforce Software
 (hanael:175.207.8.117:1666)
 Static (static view, master only)
