@@ -53,4 +53,4 @@ set COMMAND=p4 -C utf8 -c %WORKSPACE% -p %SERVER% -u %USER%
 
 %COMMAND% edit -c default "%DIR%\Trunk\Client\Binaries\Win64"\... > log
 %COMMAND% revert -a "%DIR%\Trunk\Client\Binaries\Win64"\... > log
-%COMMAND% submit -d "최신 dll by Jenkins" %DIR%\Trunk\Client\Binaries\Win64\*.dll
+%COMMAND% submit -d "latest dll by jenkins" //depot/Trunk/Client/Binaries/Win64/*.dll
