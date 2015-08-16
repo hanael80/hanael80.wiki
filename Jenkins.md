@@ -54,3 +54,35 @@ set COMMAND=p4 -C utf8 -c %WORKSPACE% -p %SERVER% -u %USER%
 %COMMAND% edit -c default "%DIR%\Trunk\Client\Binaries\Win64"\... > log
 %COMMAND% revert -a "%DIR%\Trunk\Client\Binaries\Win64"\... > log
 %COMMAND% submit -d "latest dll by jenkins" //depot/Trunk/Client/Binaries/Win64/*.dll
+
+
+
+
+
+
+
+안드로이드 빌드할 때
+BuildCommand.Execute: ERROR: BUILD FAILED
+Program.Main: ERROR: AutomationTool terminated with exception:
+Program.Main: ERROR: Exception in UnrealBuildTool: ERROR: GetBuildPlatform: No BuildPlatform found for Android
+Stacktrace:    위치: UnrealBuildTool.UEBuildPlatform.GetBuildPlatform(UnrealTargetPlatform InPlatform, Boolean bInAllowFailure)
+   위치: Project.CreateDeploymentContext(ProjectParams Params, Boolean InDedicatedServer, Boolean DoCleanStage)
+   위치: Project.CopyBuildToStagingDirectory(ProjectParams Params)
+   위치: BuildCookRun.DoBuildCookRun(ProjectParams Params)
+   위치: BuildCommand.Execute()
+   위치: AutomationTool.Automation.Execute(List`1 CommandsToExecute, CaselessDictionary`1 Commands)
+   위치: AutomationTool.Automation.Process(String[] CommandLine)
+   위치: AutomationTool.Program.MainProc(Object Param)
+   위치: AutomationTool.InternalUtils.RunSingleInstance(MainProc Main, Object Param)
+   위치: AutomationTool.Program.Main()
+Program.Main: ERROR: ERROR: GetBuildPlatform: No BuildPlatform found for Android
+ProcessManager.KillAll: Trying to kill 0 spawned processes.
+Program.Main: AutomationTool exiting with ExitCode=1
+Domain_ProcessExit
+ProcessManager.KillAll: Trying to kill 0 spawned processes.
+copying UAT log files...
+RunUAT.bat ERROR: AutomationTool was unable to run successfully.
+BUILD FAILED
+
+이게 나오면 
+언리얼 에디터에서 세팅 -> 프로젝트 세팅 -> 안드로이드 SDK로 가서 빈칸 설정
