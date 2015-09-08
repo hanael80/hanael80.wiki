@@ -89,3 +89,4 @@ BUILD FAILED
 
 - Console 쪽은 한글이 잘 나오는데 퍼포스 로그는 깨져서 나온다.
 Perforce Charset Options의 P4COMMANDCHARSET을 utf8로 하고 JAVA_TOOL_OPTIONS을 -Dfile.encoding=utf8 로 설정하니까 퍼포스 로그는 잘 나오는데 Console 쪽이 깨진다.
+둘다 cp949로 맞추니까 잘된다.
