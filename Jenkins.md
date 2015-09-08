@@ -86,3 +86,6 @@ BUILD FAILED
 
 이게 나오면 
 언리얼 에디터에서 세팅 -> 프로젝트 세팅 -> 안드로이드 SDK로 가서 빈칸 설정
+
+- Console 쪽은 한글이 잘 나오는데 퍼포스 로그는 깨져서 나온다.
+Perforce Charset Options의 P4COMMANDCHARSET을 utf8로 하고 JAVA_TOOL_OPTIONS을 -Dfile.encoding=utf8 로 설정하니까 퍼포스 로그는 잘 나오는데 Console 쪽이 깨진다.
