@@ -7,7 +7,7 @@
 * Jenkins Location -> Jenkins URL : localhost를 실제 IP로 변경
 * Jenkins Location -> System Admin e-mail address : Jenkins <seongil@netmarble.com> 이런식으로 변경
 * http://localhost:8080/pluginManager/ 에서 Perforce Plugin 설치
-
+* https://www.perforce.com/ko/downloads/helix#plugins-integrations 에서 P4VS 설치
 Perforce
 P4PORT : 175.207.8.117:1666
 Username : hanael
