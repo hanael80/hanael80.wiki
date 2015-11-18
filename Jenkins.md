@@ -1,10 +1,10 @@
 * gmail : lineagesneo@gmail.com / ps123!@#
 * github : lineagesneo / ps123!@#
-
-* http://mirrors.jenkins-ci.org/windows/latest 에서 다운 받아서 설치
+* jenkins 설치 : http://mirrors.jenkins-ci.org/windows/latest
 * http://localhost:8080/configure 접속
 * Jenkins Location -> Jenkins URL : localhost를 실제 IP로 변경
 * Jenkins Location -> System Admin e-mail address : Jenkins <seongil@netmarble.com> 이런식으로 변경
+* github 윈도우 버전 설치 : https://desktop.github.com/
 
 Perforce
 P4PORT : 175.207.8.117:1666
