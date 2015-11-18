@@ -4,6 +4,7 @@
 * http://localhost:8080/configure 접속
 * Jenkins Location -> Jenkins URL : localhost를 실제 IP로 변경
 * Jenkins Location -> System Admin e-mail address : Jenkins <seongil@netmarble.com> 이런식으로 변경
+* http://localhost:8080/pluginManager/ 에서 Perforce Plugin 설치
 * github 윈도우 버전 설치 : https://desktop.github.com/
 
 Perforce
