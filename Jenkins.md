@@ -1,3 +1,5 @@
+http://mirrors.jenkins-ci.org/windows/latest 에서 다운 받아서 설치
+
 Perforce
 P4PORT : 175.207.8.117:1666
 Username : hanael
