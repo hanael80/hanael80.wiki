@@ -1,11 +1,12 @@
 * gmail : lineagesneo@gmail.com / ps123!@#
 * github : lineagesneo / ps123!@#
+* github 윈도우 버전 설치 : https://desktop.github.com/
+* + 누르고 Add, Create, Clone 중에 Clone 선택하고 LineageS/UnrealEngine 선택.
 * jenkins 설치 : http://mirrors.jenkins-ci.org/windows/latest
 * http://localhost:8080/configure 접속
 * Jenkins Location -> Jenkins URL : localhost를 실제 IP로 변경
 * Jenkins Location -> System Admin e-mail address : Jenkins <seongil@netmarble.com> 이런식으로 변경
 * http://localhost:8080/pluginManager/ 에서 Perforce Plugin 설치
-* github 윈도우 버전 설치 : https://desktop.github.com/
 
 Perforce
 P4PORT : 175.207.8.117:1666
