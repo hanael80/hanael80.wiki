@@ -1,4 +1,5 @@
-lineagesneo@gmail.com / ps123!@#
+* gmail : lineagesneo@gmail.com / ps123!@#
+* github : lineagesneo / ps123!@#
 
 * http://mirrors.jenkins-ci.org/windows/latest 에서 다운 받아서 설치
 * http://localhost:8080/configure 접속
