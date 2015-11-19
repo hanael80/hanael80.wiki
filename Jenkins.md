@@ -8,6 +8,7 @@
 * Jenkins Location -> System Admin e-mail address : Jenkins <seongil@netmarble.com> 이런식으로 변경
 * http://localhost:8080/pluginManager/ 에서 Perforce Plugin 설치
 * https://www.perforce.com/ko/downloads/helix#plugins-integrations 에서 P4VS 설치
+* services.msc -> Jenkins 더블 클릭 -> 로그온 -> 계정 지정에서 .\Hanael 처럼 .\다음에 윈도우 계정을 넣고   암호 입력하고 서비스 재시작. 안 그러면 젠킨스에서 계정 내의 파일들을 마음껏 접근 못함.
 Perforce
 P4PORT : 175.207.8.117:1666
 Username : hanael
